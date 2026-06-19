@@ -1,0 +1,106 @@
+.doctor-dashboard-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.doctor-navbar {
+  background: #ffffff;
+  padding: 18px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+.doctor-logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f766e;
+}
+
+.doctor-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 700;
+}
+
+.doctor-nav-right button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.doctor-main {
+  padding: 36px;
+}
+
+.doctor-hero,
+.doctor-panel,
+.doctor-stat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.doctor-hero {
+  padding: 26px;
+  margin-bottom: 22px;
+}
+
+.doctor-hero h1,
+.doctor-panel h2 {
+  color: #64748b;
+}
+
+.doctor-hero p,
+.doctor-panel p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.doctor-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.doctor-stat-card {
+  padding: 22px;
+}
+
+.doctor-stat-card h3 {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.doctor-stat-card p {
+  color: #0f766e;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.doctor-panel {
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  .doctor-navbar {
+    padding: 16px 20px;
+  }
+
+  .doctor-main {
+    padding: 22px;
+  }
+
+  .doctor-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
